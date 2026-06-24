@@ -1,0 +1,6 @@
+{
+  "name": "Dịch Vụ Tool Bot Tự Động Hóa",
+  "description": "Nhận thiết kế và phát triển tool, bot, tự động hóa theo yêu cầu. Hỗ trợ MMO không cần cọc, thanh toán sau khi hoàn thành.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
